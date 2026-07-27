@@ -1,0 +1,120 @@
+2026-03-30 11:39:57,173 [INFO] __main__ – Flask app created. Registered blueprints: ['main']
+2026-03-30 11:39:57,175 [INFO] __main__ – Starting Forest Fire Detection server on http://127.0.0.1:5000
+2026-03-30 11:39:58,335 [INFO] werkzeug – [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.15.185:5000
+2026-03-30 11:39:58,426 [INFO] werkzeug – [33mPress CTRL+C to quit[0m
+2026-03-30 11:39:58,444 [INFO] werkzeug –  * Restarting with stat
+2026-03-30 11:40:01,438 [INFO] __main__ – Flask app created. Registered blueprints: ['main']
+2026-03-30 11:40:01,439 [INFO] __main__ – Starting Forest Fire Detection server on http://127.0.0.1:5000
+2026-03-30 11:40:01,490 [WARNING] werkzeug –  * Debugger is active!
+2026-03-30 11:40:01,507 [INFO] werkzeug –  * Debugger PIN: 905-542-299
+2026-03-30 11:40:22,597 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:22] "GET / HTTP/1.1" 200 -
+2026-03-30 11:40:23,259 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:23] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-30 11:40:23,263 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:23] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-03-30 11:40:23,381 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:23] "GET /static/img/class_distribution.png HTTP/1.1" 200 -
+2026-03-30 11:40:23,405 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:23] "GET /static/img/temp_distribution.png HTTP/1.1" 200 -
+2026-03-30 11:40:23,522 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:23] "GET /static/img/correlation_heatmap.png HTTP/1.1" 200 -
+2026-03-30 11:40:23,591 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:23] "GET /static/img/fires_per_month.png HTTP/1.1" 200 -
+2026-03-30 11:40:23,722 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:23] "GET /static/img/feature_importance.png HTTP/1.1" 200 -
+2026-03-30 11:40:23,768 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:23] "GET /static/img/random_forest_confusion.png HTTP/1.1" 200 -
+2026-03-30 11:40:24,039 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:40:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-30 11:50:09,865 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:09] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-03-30 11:50:09,935 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:09] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-30 11:50:10,031 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:10] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-30 11:50:10,600 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:10] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-30 11:50:46,819 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:46] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-03-30 11:50:46,950 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:46] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-30 11:50:46,965 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:46] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-30 11:50:47,093 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:47] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-30 11:50:48,098 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:48] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-03-30 11:50:48,206 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:48] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-30 11:50:48,281 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:48] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-30 11:50:48,410 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:50:48] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-30 11:52:12,112 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:52:12] "GET / HTTP/1.1" 200 -
+2026-03-30 11:52:12,179 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:52:12] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-30 11:52:12,194 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:52:12] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-03-30 11:52:33,494 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:52:33] "GET / HTTP/1.1" 200 -
+2026-03-30 11:52:33,620 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:52:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-30 11:52:33,754 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:52:33] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-03-30 11:57:20,814 [INFO] routes – Received prediction request: {'FFMC': 90.6, 'DMC': 35.4, 'DC': 669.1, 'ISI': 6.7, 'temp': 20, 'RH': 40, 'wind': 1, 'rain': 0.5}
+2026-03-30 11:57:24,143 [INFO] src.predict – Model artifacts loaded from C:\Users\Aasritha\OneDrive\Desktop\forest-fire-detection
+2026-03-30 11:57:24,260 [INFO] src.predict – Prediction → label=No Fire  prob=0.010  risk=Low
+2026-03-30 11:57:24,262 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:57:24] "POST /predict HTTP/1.1" 200 -
+2026-03-30 11:57:58,947 [INFO] routes – Received prediction request: {'FFMC': 90.6, 'DMC': 35.4, 'DC': 669.1, 'ISI': 6.7, 'temp': 20, 'RH': 40, 'wind': 1, 'rain': 0.5}
+2026-03-30 11:57:59,124 [INFO] src.predict – Prediction → label=No Fire  prob=0.010  risk=Low
+2026-03-30 11:57:59,134 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 11:57:59] "POST /predict HTTP/1.1" 200 -
+2026-03-30 17:53:23,588 [INFO] routes – Received prediction request: {'FFMC': 90.6, 'DMC': 35.4, 'DC': 669.1, 'ISI': 24.6, 'temp': 20, 'RH': 40, 'wind': 10, 'rain': 9.8}
+2026-03-30 17:53:23,743 [INFO] src.predict – Prediction → label=No Fire  prob=0.117  risk=Low
+2026-03-30 17:53:23,744 [INFO] werkzeug – 172.17.15.185 - - [30/Mar/2026 17:53:23] "POST /predict HTTP/1.1" 200 -
+2026-04-26 19:24:16,321 [INFO] __main__ – Flask app created. Registered blueprints: ['main']
+2026-04-26 19:24:16,333 [INFO] __main__ – Starting Forest Fire Detection server on http://127.0.0.1:5000
+2026-04-26 19:24:16,691 [INFO] werkzeug – [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.12:5000
+2026-04-26 19:24:16,692 [INFO] werkzeug – [33mPress CTRL+C to quit[0m
+2026-04-26 19:24:16,699 [INFO] werkzeug –  * Restarting with stat
+2026-04-26 19:24:19,680 [INFO] __main__ – Flask app created. Registered blueprints: ['main']
+2026-04-26 19:24:19,680 [INFO] __main__ – Starting Forest Fire Detection server on http://127.0.0.1:5000
+2026-04-26 19:24:19,725 [WARNING] werkzeug –  * Debugger is active!
+2026-04-26 19:24:19,787 [INFO] werkzeug –  * Debugger PIN: 905-542-299
+2026-04-26 19:24:41,626 [INFO] werkzeug – 192.168.1.12 - - [26/Apr/2026 19:24:41] "GET / HTTP/1.1" 200 -
+2026-04-26 19:24:42,508 [INFO] werkzeug – 192.168.1.12 - - [26/Apr/2026 19:24:42] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-04-26 19:24:42,796 [INFO] werkzeug – 192.168.1.12 - - [26/Apr/2026 19:24:42] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-04-26 19:24:43,350 [INFO] werkzeug – 192.168.1.12 - - [26/Apr/2026 19:24:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-26 19:30:27,822 [INFO] routes – Received prediction request: {'FFMC': 57.7, 'DMC': 50.9, 'DC': 200.2, 'ISI': 4.2, 'temp': 30.3, 'RH': 25, 'wind': 10, 'rain': 2.2}
+2026-04-26 19:30:57,340 [INFO] src.predict – Model artifacts loaded from C:\Users\Aasritha\OneDrive\Desktop\forest-fire-detection
+2026-04-26 19:30:57,653 [INFO] src.predict – Prediction → label=No Fire  prob=0.439  risk=Medium
+2026-04-26 19:30:57,656 [INFO] werkzeug – 192.168.1.12 - - [26/Apr/2026 19:30:57] "POST /predict HTTP/1.1" 200 -
+2026-05-01 14:42:18,378 [INFO] __main__ – Flask app created. Registered blueprints: ['main']
+2026-05-01 14:42:18,381 [INFO] __main__ – Starting Forest Fire Detection server on http://127.0.0.1:5000
+2026-05-01 14:42:18,624 [INFO] werkzeug – [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.188.69.249:5000
+2026-05-01 14:42:18,626 [INFO] werkzeug – [33mPress CTRL+C to quit[0m
+2026-05-01 14:42:18,632 [INFO] werkzeug –  * Restarting with stat
+2026-05-01 14:42:21,510 [INFO] __main__ – Flask app created. Registered blueprints: ['main']
+2026-05-01 14:42:21,511 [INFO] __main__ – Starting Forest Fire Detection server on http://127.0.0.1:5000
+2026-05-01 14:42:21,556 [WARNING] werkzeug –  * Debugger is active!
+2026-05-01 14:42:21,584 [INFO] werkzeug –  * Debugger PIN: 905-542-299
+2026-05-01 14:42:32,002 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 14:42:32] "GET / HTTP/1.1" 200 -
+2026-05-01 14:42:32,786 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 14:42:32] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-05-01 14:42:32,907 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 14:42:32] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-05-01 14:42:34,202 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 14:42:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-01 14:44:32,753 [INFO] routes – Received prediction request: {'FFMC': 100, 'DMC': 50, 'DC': 22, 'ISI': 15.9, 'temp': 22, 'RH': 12, 'wind': 40, 'rain': 14.7}
+2026-05-01 14:44:55,287 [INFO] src.predict – Model artifacts loaded from C:\Users\Aasritha\OneDrive\Desktop\forest-fire-detection
+2026-05-01 14:44:55,289 [WARNING] routes – Validation error: 'FFMC' out of valid range [18.7, 96.2] (got 100.0). | 'wind' out of valid range [0.0, 30.0] (got 40.0).
+2026-05-01 14:44:55,292 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 14:44:55] "[31m[1mPOST /predict HTTP/1.1[0m" 422 -
+2026-05-01 14:45:24,773 [INFO] routes – Received prediction request: {'FFMC': 59.2, 'DMC': 50, 'DC': 22, 'ISI': 15.9, 'temp': 22, 'RH': 12, 'wind': 40, 'rain': 14.7}
+2026-05-01 14:45:24,774 [WARNING] routes – Validation error: 'wind' out of valid range [0.0, 30.0] (got 40.0).
+2026-05-01 14:45:24,778 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 14:45:24] "[31m[1mPOST /predict HTTP/1.1[0m" 422 -
+2026-05-01 14:45:49,748 [INFO] routes – Received prediction request: {'FFMC': 100, 'DMC': 50, 'DC': 22, 'ISI': 15.9, 'temp': 22, 'RH': 12, 'wind': 23.5, 'rain': 14.7}
+2026-05-01 14:45:49,751 [WARNING] routes – Validation error: 'FFMC' out of valid range [18.7, 96.2] (got 100.0).
+2026-05-01 14:45:49,755 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 14:45:49] "[31m[1mPOST /predict HTTP/1.1[0m" 422 -
+2026-05-01 14:49:18,664 [INFO] routes – Received prediction request: {'FFMC': 100, 'DMC': 50, 'DC': 22, 'ISI': 15.9, 'temp': 22, 'RH': 12, 'wind': 23.5, 'rain': 14.7}
+2026-05-01 14:49:18,665 [WARNING] routes – Validation error: 'FFMC' out of valid range [18.7, 96.2] (got 100.0).
+2026-05-01 14:49:18,667 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 14:49:18] "[31m[1mPOST /predict HTTP/1.1[0m" 422 -
+2026-05-01 14:49:30,581 [INFO] routes – Received prediction request: {'FFMC': 59.5, 'DMC': 50, 'DC': 22, 'ISI': 15.9, 'temp': 22, 'RH': 12, 'wind': 23.5, 'rain': 14.7}
+2026-05-01 14:49:30,777 [INFO] src.predict – Prediction → label=No Fire  prob=0.222  risk=Low
+2026-05-01 14:49:30,779 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 14:49:30] "POST /predict HTTP/1.1" 200 -
+2026-05-01 15:44:45,414 [INFO] __main__ – Flask app created. Registered blueprints: ['main']
+2026-05-01 15:44:45,483 [INFO] __main__ – Starting Forest Fire Detection server on http://127.0.0.1:5000
+2026-05-01 15:44:47,039 [INFO] werkzeug – [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.188.69.249:5000
+2026-05-01 15:44:47,040 [INFO] werkzeug – [33mPress CTRL+C to quit[0m
+2026-05-01 15:44:47,047 [INFO] werkzeug –  * Restarting with stat
+2026-05-01 15:44:52,779 [INFO] __main__ – Flask app created. Registered blueprints: ['main']
+2026-05-01 15:44:52,779 [INFO] __main__ – Starting Forest Fire Detection server on http://127.0.0.1:5000
+2026-05-01 15:44:52,842 [WARNING] werkzeug –  * Debugger is active!
+2026-05-01 15:44:52,862 [INFO] werkzeug –  * Debugger PIN: 905-542-299
+2026-05-01 15:45:58,423 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 15:45:58] "GET / HTTP/1.1" 200 -
+2026-05-01 15:45:58,600 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 15:45:58] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-05-01 15:45:58,799 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 15:45:58] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-05-01 15:46:11,664 [INFO] routes – Received prediction request: {'FFMC': 59.5, 'DMC': 50, 'DC': 22, 'ISI': 15.9, 'temp': 22, 'RH': 12, 'wind': 23.5, 'rain': 14.7}
+2026-05-01 15:46:11,772 [INFO] src.predict – Prediction → label=No Fire  prob=0.222  risk=Low
+2026-05-01 15:46:11,772 [INFO] werkzeug – 127.0.0.1 - - [01/May/2026 15:46:11] "POST /predict HTTP/1.1" 200 -
